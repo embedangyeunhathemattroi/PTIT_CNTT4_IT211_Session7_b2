@@ -1,0 +1,6 @@
+Bản chất của @Before Advice:
+Khuyên thị này chỉ đóng vai trò như một trạm quan sát,
+chạy xen vào ngay trước khi phương thức chính bắt đầu thực thi.
+Cơ chế ngắt luồng: Spring AOP chỉ dừng thực thi phương thức gốc (JoinPoint) khi và chỉ khi trong Advice xảy ra một
+Ngoại lệ (Exception) chưa được bắt (uncaught exception).Nguyên nhân lỗi: Lệnh System.out.println() chỉ là một hành động xuất dữ liệu tiêu chuẩn ra màn hình Console.
+Câu lệnh này chạy thành công mượt mà, không tạo ra lỗi phần cứng hay phần mềm, do đó luồng điều khiển của ứng dụng vẫn tiếp tục trôi xuống và gọi phương thức gốc addProduct().
